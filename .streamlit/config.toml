@@ -1,0 +1,11 @@
+[theme]
+primaryColor = "#2E7D32" # Forest Green accent
+backgroundColor = "#F4F9F6" # Light green-gray background
+secondaryBackgroundColor = "#EAF5EE" # Soft light green for sidebar and cards
+textColor = "#0F3B26" # Dark forest green for readable text
+font = "sans serif"
+
+[server]
+headless = true
+enableCORS = false
+enableXsrfProtection = false

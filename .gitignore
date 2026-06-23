@@ -1,0 +1,25 @@
+# Python build/cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Virtual Environments
+venv/
+.venv/
+env/
+ENV/
+
+# Databases & User Logs
+*.db
+data/thyroscan_history.db
+
+# User PDF Reports
+ThyroScan_Report_*.pdf
+*.pdf
+
+# OS files
+.DS_Store
+Thumbs.db
